@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pranav P K | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: white;
+        }
+        header {
+            background: #102b4e;
+            padding: 25px;
+            text-align: center;
+        }
+        header h1 { color: #38bdf8; }
+        nav {
+            background: #16365c;
+            padding: 17px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+        nav a:hover { color: #38bdf8; }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #071426, #17436c);
+        }
+        .hero h1 { font-size: 45px; }
+        .hero h2 { color: #38bdf8; }
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 13px 25px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        .btn:hover { background: #0369a1; }
+        .container {
+            width: 85%;
+            margin: 35px auto;
+            padding: 30px;
+            background: #10243d;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background: #193b60;
+            padding: 25px;
+            width: 250px;
+            border-radius: 10px;
+        }
+        .card h3 { color: #38bdf8; }
+        footer {
+            background: #102b4e;
+            text-align: center;
+            padding: 20px;
+        }
+        @media(max-width:600px) {
+            nav a { display: inline-block; margin: 8px; }
+            .hero h1 { font-size: 32px; }
+            .container { width: 92%; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>PRANAV P K</h1>
+    <p>Personal Portfolio Website</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Hello, Welcome to My Portfolio!</h2>
+    <h1>I'm Pranav P K</h1>
+    <p>
+        Computer Science Engineering Student<br>
+        Aerospace Enthusiast | Technology Explorer<br>
+        Interested in Ethical Hacking and Programming
+    </p>
+
+    <a href="resume.html" class="btn">View My Resume</a>
+    <a href="about.html" class="btn">Explore More</a>
+</section>
+
+<div class="container">
+    <h2>My Areas of Interest</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Aerospace</h3>
+            <p>Interested in aircraft, spacecraft, aerodynamics and space exploration.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Interested in programming, software development and emerging technologies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cybersecurity</h3>
+            <p>Interested in ethical hacking, network security and digital protection.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Pranav P K | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
